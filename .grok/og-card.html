@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<link rel="stylesheet" href="og-fonts/fonts.local.css" />
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  html, body {
+    width: 1200px;
+    height: 630px;
+    overflow: hidden;
+    background: #05070c;
+  }
+  .sky {
+    position: relative;
+    width: 1200px;
+    height: 630px;
+    background-color: #05070c;
+    background-image:
+      radial-gradient(ellipse 62% 70% at 50% 50%, rgba(126, 184, 255, 0.16), transparent 58%),
+      radial-gradient(ellipse 34% 42% at 74% 18%, rgba(168, 85, 247, 0.2), transparent 70%),
+      radial-gradient(ellipse 28% 36% at 18% 82%, rgba(20, 184, 166, 0.12), transparent 72%),
+      radial-gradient(1.6px 1.6px at 8% 14%, #fff 50%, transparent 52%),
+      radial-gradient(1px 1px at 14% 38%, #c9e4ff 50%, transparent 52%),
+      radial-gradient(1.4px 1.4px at 22% 72%, #fff 50%, transparent 52%),
+      radial-gradient(1px 1px at 31% 22%, #d6c7ff 50%, transparent 52%),
+      radial-gradient(1.2px 1.2px at 39% 84%, #fff 50%, transparent 52%),
+      radial-gradient(1px 1px at 47% 12%, #e8f3ff 50%, transparent 52%),
+      radial-gradient(1.5px 1.5px at 63% 18%, #fff 50%, transparent 52%),
+      radial-gradient(1px 1px at 71% 66%, #c9e4ff 50%, transparent 52%),
+      radial-gradient(1.3px 1.3px at 82% 28%, #fff 50%, transparent 52%),
+      radial-gradient(1px 1px at 88% 58%, #d6c7ff 50%, transparent 52%),
+      radial-gradient(1.2px 1.2px at 93% 16%, #fff 50%, transparent 52%),
+      radial-gradient(1px 1px at 6% 88%, #e7fff9 50%, transparent 52%),
+      radial-gradient(1.4px 1.4px at 54% 92%, #fff 50%, transparent 52%),
+      radial-gradient(1px 1px at 76% 90%, #c9e4ff 50%, transparent 52%),
+      radial-gradient(1px 1px at 18% 48%, #fff 50%, transparent 52%),
+      radial-gradient(1.2px 1.2px at 96% 78%, #fff 50%, transparent 52%);
+  }
+  .stars {
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+  }
+  .star {
+    position: absolute;
+    border-radius: 50%;
+    background: #fff;
+  }
+  .stage {
+    position: absolute;
+    left: 600px;
+    top: 315px;
+    width: 0;
+    height: 0;
+  }
+  .ring, .ring-glow {
+    position: absolute;
+    width: 372px;
+    height: 372px;
+    left: -186px;
+    top: -186px;
+    border-radius: 50%;
+    background: conic-gradient(
+      from 28deg,
+      transparent 0deg,
+      rgba(126, 184, 255, 0.95) 42deg,
+      rgba(126, 184, 255, 0.15) 78deg,
+      transparent 108deg,
+      rgba(168, 85, 247, 0.9) 156deg,
+      rgba(168, 85, 247, 0.2) 198deg,
+      transparent 228deg,
+      rgba(20, 184, 166, 0.88) 274deg,
+      rgba(20, 184, 166, 0.16) 312deg,
+      transparent 348deg
+    );
+    -webkit-mask: radial-gradient(circle, transparent 61%, #000 65.5%, #000 78%, transparent 83%);
+    mask: radial-gradient(circle, transparent 61%, #000 65.5%, #000 78%, transparent 83%);
+  }
+  .ring-glow {
+    filter: blur(14px);
+    opacity: 0.85;
+    transform: scale(1.04);
+  }
+  .inner {
+    position: absolute;
+    width: 236px;
+    height: 236px;
+    left: -118px;
+    top: -118px;
+    border-radius: 50%;
+    border: 1px solid rgba(126, 184, 255, 0.28);
+    box-shadow: inset 0 0 40px rgba(126, 184, 255, 0.06);
+  }
+  .orb {
+    position: absolute;
+    width: 86px;
+    height: 86px;
+    left: -43px;
+    top: -43px;
+    border-radius: 50%;
+    border: 1px solid rgba(255, 255, 255, 0.42);
+  }
+  .orb.ice {
+    background: radial-gradient(circle at 32% 28%, #f7fcff 0%, #7eb8ff 40%, #1d4e89 74%, #071018 100%);
+    box-shadow: inset -10px -14px 18px rgba(0, 0, 0, 0.45), 0 0 22px rgba(126, 184, 255, 0.4);
+  }
+  .orb.teal {
+    background: radial-gradient(circle at 32% 28%, #f3fffb 0%, #14b8a6 44%, #0b3d38 76%, #04110f 100%);
+    box-shadow: inset -10px -14px 18px rgba(0, 0, 0, 0.45), 0 0 22px rgba(20, 184, 166, 0.38);
+  }
+  .orb.gold {
+    background: radial-gradient(circle at 32% 28%, #fffaf0 0%, #fbbf24 46%, #7a5a12 76%, #1a1203 100%);
+    box-shadow: inset -10px -14px 18px rgba(0, 0, 0, 0.4), 0 0 22px rgba(251, 191, 36, 0.36);
+  }
+  .orb.violet {
+    background: radial-gradient(circle at 32% 28%, #fbf6ff 0%, #a855f7 44%, #3b1764 76%, #14081f 100%);
+    box-shadow: inset -10px -14px 18px rgba(0, 0, 0, 0.45), 0 0 22px rgba(168, 85, 247, 0.4);
+  }
+  .lockup {
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 240px;
+    transform: translate(-50%, -50%);
+    text-align: center;
+    color: #eef4ff;
+  }
+  h1 {
+    font-family: Fraunces, Georgia, "Iowan Old Style", serif;
+    font-weight: 600;
+    font-size: 76px;
+    line-height: 0.84;
+    letter-spacing: -0.03em;
+    color: #f3f7ff;
+    text-shadow: 0 0 24px rgba(126, 184, 255, 0.28);
+  }
+  h1 .desk {
+    display: block;
+    margin-top: 6px;
+    font-weight: 500;
+    font-size: 68px;
+    letter-spacing: -0.02em;
+    color: #e7eefb;
+  }
+  .vignette {
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+    background: radial-gradient(ellipse at 50% 50%, transparent 46%, rgba(5, 7, 12, 0.45) 100%);
+  }
+</style>
+</head>
+<body>
+  <div class="sky">
+    <div class="stars" id="stars"></div>
+    <div class="stage">
+      <div class="ring-glow"></div>
+      <div class="ring"></div>
+      <div class="inner"></div>
+      <div class="orb ice" style="transform: rotate(0deg) translateY(-214px)"></div>
+      <div class="orb teal" style="transform: rotate(60deg) translateY(-214px)"></div>
+      <div class="orb gold" style="transform: rotate(120deg) translateY(-214px)"></div>
+      <div class="orb ice" style="transform: rotate(180deg) translateY(-214px)"></div>
+      <div class="orb violet" style="transform: rotate(240deg) translateY(-214px)"></div>
+      <div class="orb teal" style="transform: rotate(300deg) translateY(-214px)"></div>
+      <div class="lockup">
+        <h1>RTE<span class="desk">desk</span></h1>
+      </div>
+    </div>
+    <div class="vignette"></div>
+  </div>
+  <script>
+    const root = document.getElementById("stars");
+    const rnd = (n) => { const x = Math.sin(n * 997) * 10000; return x - Math.floor(x); };
+    for (let i = 0; i < 90; i++) {
+      const s = document.createElement("i");
+      s.className = "star";
+      const size = rnd(i + 3) < 0.12 ? 2.2 : rnd(i + 1) < 0.4 ? 1.4 : 1;
+      s.style.width = size + "px";
+      s.style.height = size + "px";
+      s.style.left = (rnd(i + 11) * 100) + "%";
+      s.style.top = (rnd(i + 29) * 100) + "%";
+      s.style.opacity = (0.35 + rnd(i + 7) * 0.65).toFixed(2);
+      const tint = rnd(i + 13);
+      s.style.background = tint > 0.82 ? "#d6c7ff" : tint > 0.64 ? "#c9e4ff" : "#fff";
+      root.appendChild(s);
+    }
+  </script>
+</body>
+</html>

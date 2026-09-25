@@ -1,0 +1,1 @@
+import{n as e,t}from"./index-dDwmXSmS.js";var n=e(),r=function(){return(0,n.jsx)(t,{to:`/`})};export{r as component};

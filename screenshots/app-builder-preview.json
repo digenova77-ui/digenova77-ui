@@ -1,0 +1,36 @@
+{
+  "url": "http://127.0.0.1:8080/",
+  "viewports": {
+    "desktop": {
+      "width": 1280,
+      "height": 800,
+      "status": 200,
+      "title": "RTE desk",
+      "hasCanvas": false,
+      "bodyTextLen": 372,
+      "bodyTextHash": "989883a95cc93400e8f33b075b03821dd30bca621cccdfa99cc50f24317acc72",
+      "bodyTextPrefix": "AI WATCHDOG RTE desk Built for biosynthetic operation. The host ",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/app-builder-preview.png"
+    },
+    "mobile": {
+      "width": 390,
+      "height": 844,
+      "status": 200,
+      "title": "RTE desk",
+      "hasCanvas": false,
+      "bodyTextLen": 372,
+      "bodyTextHash": "989883a95cc93400e8f33b075b03821dd30bca621cccdfa99cc50f24317acc72",
+      "bodyTextPrefix": "AI WATCHDOG RTE desk Built for biosynthetic operation. The host ",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/app-builder-preview-mobile.png"
+    }
+  },
+  "brandWarnings": [],
+  "authWarnings": [],
+  "verdictFile": "/workspace/screenshots/app-builder-preview.json"
+}
