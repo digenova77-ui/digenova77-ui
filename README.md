@@ -1,3 +1,31 @@
+# DualisCapax — one law, four pillars, prove us wrong
+
+> All or nothing · The host blueprint remains safe · The blueprint for attack
+> is contra attack to 50/50 · Measure Residue on Pristine Cleanup Run.
+> The law, under no one's name.
+
+Live: https://dualiscapax.com — Law-first front door, doors, HUD, newsroom,
+library, film. Every claim graded where it stands. **Proof not landed. No flow.**
+
+## Capability state (marked when a capability evolves, not every run)
+
+| Capability | Grade |
+|---|---|
+| Law-first site, doors, HUD page, newsroom, library | LIVE |
+| Persistence loop (hourly production vs approved Bullseye, receipts) | LIVE |
+| Pyramid philosophy/science split + globes | PROTOTYPE (in candidate chain) |
+| Observer card (who/what/where/when/how) | PROTOTYPE (in candidate chain) |
+| DCCP native local test | PROTOTYPE, local only — transport not tested, ceremony shut |
+| Unity ID binding | NOT BUILT — gates shut |
+| Tokenomics / Merit / eFuse settlement | SPECIFIED — settlement disabled, not passed |
+
+Four layers, kept distinct: **Playground of Unity** (belongs to its
+participants) · **the Protocol** (rules of interaction) · **DualisCapax
+System** (implementation) · **DualisCapax Company** (messenger and steward).
+Corporate continuity is not a condition of protocol continuity.
+
+No live coin. No live wallet. No live emission.
+
 # DualisCapax — the perpetual world
 
 > From the Joule to the leaf: computation measured to the Joule, proof carried
